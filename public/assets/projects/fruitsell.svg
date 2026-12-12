@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#08080a"/>
+      <stop offset="100%" stop-color="#121215"/>
+    </linearGradient>
+    <linearGradient id="goldSilver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFED9C"/>
+      <stop offset="50%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#C0C0C0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect x="64" y="56" width="672" height="388" rx="24" fill="#111114" fill-opacity="0.92" stroke="#FFD700" stroke-opacity="0.3" stroke-width="1.5"/>
+  <text x="102" y="96" fill="#FFED9C" font-family="system-ui, sans-serif" font-size="15" font-weight="700" letter-spacing="1.6">FRUITSELL</text>
+  <rect x="520" y="76" width="180" height="28" rx="14" fill="#18181b" stroke="#C0C0C0" stroke-opacity="0.35"/>
+  <text x="610" y="94" fill="#E5E7EB" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">FRESH MARKET UI</text>
+  <rect x="100" y="136" width="184" height="266" rx="18" fill="#16161a" stroke="#FFD700" stroke-opacity="0.32"/>
+  <circle cx="192" cy="212" r="44" fill="#FFD700" fill-opacity="0.14" stroke="#FFD700" stroke-width="2"/>
+  <circle cx="192" cy="214" r="24" fill="url(#goldSilver)"/>
+  <rect x="128" y="282" width="128" height="12" rx="6" fill="#F4F4F5" fill-opacity="0.88"/>
+  <rect x="148" y="304" width="88" height="9" rx="4.5" fill="#FFD700" fill-opacity="0.6"/>
+  <rect x="126" y="336" width="132" height="36" rx="10" fill="url(#goldSilver)"/>
+  <text x="192" y="358" fill="#0a0a0a" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">Add to Cart</text>
+
+  <rect x="308" y="136" width="184" height="266" rx="18" fill="#16161a" stroke="#C0C0C0" stroke-opacity="0.32"/>
+  <circle cx="400" cy="212" r="44" fill="#C0C0C0" fill-opacity="0.14" stroke="#C0C0C0" stroke-width="2"/>
+  <circle cx="400" cy="214" r="24" fill="#E5E7EB"/>
+  <rect x="336" y="282" width="128" height="12" rx="6" fill="#F4F4F5" fill-opacity="0.88"/>
+  <rect x="356" y="304" width="88" height="9" rx="4.5" fill="#C0C0C0" fill-opacity="0.6"/>
+  <rect x="334" y="336" width="132" height="36" rx="10" fill="#18181b" stroke="#FFD700" stroke-opacity="0.5"/>
+  <text x="400" y="358" fill="#FFED9C" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">Quick View</text>
+
+  <rect x="516" y="136" width="184" height="266" rx="18" fill="#16161a" stroke="#FFD700" stroke-opacity="0.32"/>
+  <circle cx="608" cy="212" r="44" fill="#FFD700" fill-opacity="0.12" stroke="#FFD700" stroke-width="2"/>
+  <circle cx="598" cy="218" r="13" fill="#FFD700"/>
+  <circle cx="618" cy="218" r="13" fill="#C0C0C0"/>
+  <circle cx="608" cy="200" r="13" fill="#FFED9C"/>
+  <rect x="544" y="282" width="128" height="12" rx="6" fill="#F4F4F5" fill-opacity="0.88"/>
+  <rect x="564" y="304" width="88" height="9" rx="4.5" fill="#FFD700" fill-opacity="0.6"/>
+  <rect x="542" y="336" width="132" height="36" rx="10" fill="#18181b" stroke="#C0C0C0" stroke-opacity="0.5"/>
+  <text x="608" y="358" fill="#E5E7EB" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">Tailwind UI</text>
+</svg>

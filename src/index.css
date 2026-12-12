@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-xs: 26.25rem;
+}
+
+@layer base {
+  :root {
+    --bg-primary: #0a0a0a;
+    --bg-secondary: #141414;
+    --primary-gold: #ffd700;
+    --primary-gold-dark: #b8860b;
+    --glow-gold: #ffed9c;
+    --primary-silver: #c0c0c0;
+    --glow-silver: #f0f0f0;
+  }
+
+  html {
+    background-color: #0a0a0a;
+    color: #f8fafc;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #0a0a0a;
+    overflow-x: clip;
+    min-height: 100vh;
+    touch-action: manipulation;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+
+  .font-mono-code {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+  }
+}
+
+/* Custom Gold & Silver Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #ffd700, #c0c0c0);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #ffed9c, #ffd700);
+}
+
+/* Optimized Glass Surfaces (avoids multi-layer blur compositor lag during scroll) */
+.glass-panel {
+  background: linear-gradient(135deg, rgba(22, 22, 26, 0.9), rgba(10, 10, 13, 0.95));
+  border: 1px solid rgba(192, 192, 192, 0.16);
+  box-shadow:
+    0 16px 38px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.glass-panel-hover {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease,
+    box-shadow 0.28s ease;
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(255, 215, 0, 0.45);
+  box-shadow:
+    0 20px 44px rgba(0, 0, 0, 0.65),
+    0 0 24px rgba(255, 215, 0, 0.14),
+    inset 0 1px 0 rgba(255, 237, 156, 0.14);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(120deg, #fff4bd 0%, #ffd700 45%, #d4a017 75%, #e5e7eb 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gradient-silver {
+  background: linear-gradient(90deg, #ffffff 0%, #d4d4d8 50%, #ffd700 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Premium Metallic Chrome 3D Typography */
+.text-chrome-3d {
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #e5e7eb 24%,
+    #9ca3af 48%,
+    #ffed9c 66%,
+    #ffd700 84%,
+    #b8860b 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter:
+    drop-shadow(0 1px 0 rgba(255, 255, 255, 0.24))
+    drop-shadow(0 3px 0 rgba(120, 90, 20, 0.52))
+    drop-shadow(0 8px 16px rgba(0, 0, 0, 0.8));
+}
+
+.heading-3d-depth {
+  filter:
+    drop-shadow(0 2px 0 rgba(160, 130, 50, 0.35))
+    drop-shadow(0 6px 12px rgba(0, 0, 0, 0.7));
+}
+
+/* Reduced motion safety */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

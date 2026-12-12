@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#08080a"/>
+      <stop offset="100%" stop-color="#121215"/>
+    </linearGradient>
+    <linearGradient id="goldSilver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFED9C"/>
+      <stop offset="50%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#C0C0C0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect x="64" y="56" width="672" height="388" rx="24" fill="#111114" fill-opacity="0.92" stroke="#C0C0C0" stroke-opacity="0.3" stroke-width="1.5"/>
+  <text x="102" y="96" fill="#FFED9C" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1.8">SOCIALSPHERE</text>
+  <rect x="572" y="78" width="128" height="24" rx="12" fill="#18181b" stroke="#FFD700" stroke-opacity="0.4"/>
+  <text x="636" y="94" fill="#FFED9C" font-family="system-ui, sans-serif" font-size="10.5" text-anchor="middle">NEXT.JS + API</text>
+  <g stroke="url(#goldSilver)" stroke-opacity="0.38" stroke-width="1.5">
+    <line x1="170" y1="160" x2="215" y2="252"/>
+    <line x1="170" y1="340" x2="215" y2="252"/>
+    <line x1="282" y1="196" x2="215" y2="252"/>
+    <line x1="276" y1="318" x2="215" y2="252"/>
+  </g>
+  <circle cx="215" cy="252" r="92" stroke="#FFD700" stroke-opacity="0.3" stroke-dasharray="6 6" stroke-width="1.5"/>
+  <circle cx="215" cy="252" r="56" stroke="#C0C0C0" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="215" cy="252" r="24" fill="url(#goldSilver)"/>
+  <circle cx="150" cy="186" r="14" fill="#18181b" stroke="#FFD700" stroke-width="2"/>
+  <circle cx="282" cy="196" r="12" fill="#18181b" stroke="#C0C0C0" stroke-width="2"/>
+  <circle cx="164" cy="322" r="12" fill="#18181b" stroke="#C0C0C0" stroke-width="2"/>
+  <circle cx="276" cy="318" r="14" fill="#18181b" stroke="#FFD700" stroke-width="2"/>
+  <rect x="364" y="132" width="332" height="124" rx="16" fill="#16161a" stroke="#FFD700" stroke-opacity="0.28"/>
+  <circle cx="398" cy="166" r="16" fill="url(#goldSilver)"/>
+  <rect x="426" y="154" width="136" height="11" rx="5.5" fill="#F4F4F5" fill-opacity="0.88"/>
+  <rect x="426" y="172" width="88" height="8" rx="4" fill="#FFD700" fill-opacity="0.65"/>
+  <rect x="382" y="198" width="292" height="10" rx="5" fill="#A1A1AA" fill-opacity="0.35"/>
+  <rect x="382" y="216" width="230" height="10" rx="5" fill="#A1A1AA" fill-opacity="0.25"/>
+  <rect x="364" y="274" width="332" height="130" rx="16" fill="#16161a" stroke="#C0C0C0" stroke-opacity="0.28"/>
+  <circle cx="398" cy="308" r="16" fill="#18181b" stroke="#C0C0C0" stroke-width="2"/>
+  <rect x="426" y="296" width="150" height="11" rx="5.5" fill="#F4F4F5" fill-opacity="0.88"/>
+  <rect x="426" y="314" width="102" height="8" rx="4" fill="#C0C0C0" fill-opacity="0.65"/>
+  <rect x="382" y="344" width="82" height="26" rx="8" fill="#18181b" stroke="#FFD700" stroke-opacity="0.35"/>
+  <rect x="476" y="344" width="82" height="26" rx="8" fill="#18181b" stroke="#C0C0C0" stroke-opacity="0.35"/>
+  <rect x="570" y="344" width="104" height="26" rx="8" fill="url(#goldSilver)"/>
+</svg>

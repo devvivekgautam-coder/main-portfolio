@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#08080a"/>
+      <stop offset="100%" stop-color="#121215"/>
+    </linearGradient>
+    <linearGradient id="goldSilver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFED9C"/>
+      <stop offset="50%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#C0C0C0"/>
+    </linearGradient>
+    <linearGradient id="vinyl" x1="180" y1="110" x2="420" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27272a"/>
+      <stop offset="50%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#1c1917"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect x="64" y="56" width="672" height="388" rx="24" fill="#111114" fill-opacity="0.92" stroke="#FFD700" stroke-opacity="0.32" stroke-width="1.5"/>
+  <circle cx="102" cy="88" r="5.5" fill="#FFD700"/>
+  <circle cx="122" cy="88" r="5.5" fill="#C0C0C0"/>
+  <circle cx="142" cy="88" r="5.5" fill="#71717a"/>
+  <rect x="520" y="77" width="180" height="22" rx="11" fill="#18181b" stroke="#C0C0C0" stroke-opacity="0.3"/>
+  <text x="610" y="92" fill="#E5E7EB" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle" letter-spacing="1.5">MUSIC GALAXY</text>
+  <circle cx="240" cy="248" r="108" fill="url(#vinyl)" stroke="url(#goldSilver)" stroke-width="2.5"/>
+  <circle cx="240" cy="248" r="88" stroke="#FFD700" stroke-opacity="0.22" stroke-width="1"/>
+  <circle cx="240" cy="248" r="68" stroke="#C0C0C0" stroke-opacity="0.26" stroke-width="1"/>
+  <circle cx="240" cy="248" r="46" stroke="#FFED9C" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="240" cy="248" r="24" fill="url(#goldSilver)"/>
+  <circle cx="240" cy="248" r="7" fill="#0a0a0a"/>
+  <rect x="392" y="138" width="296" height="96" rx="16" fill="#16161a" stroke="#C0C0C0" stroke-opacity="0.25"/>
+  <text x="414" y="168" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Nebula Echoes</text>
+  <text x="414" y="190" fill="#FFD700" font-family="system-ui, sans-serif" font-size="12" letter-spacing="1">AUDIO STREAMING</text>
+  <g fill="url(#goldSilver)">
+    <rect x="414" y="206" width="6" height="16" rx="3"/>
+    <rect x="426" y="198" width="6" height="24" rx="3"/>
+    <rect x="438" y="202" width="6" height="20" rx="3"/>
+    <rect x="450" y="194" width="6" height="28" rx="3"/>
+    <rect x="462" y="204" width="6" height="18" rx="3"/>
+    <rect x="474" y="196" width="6" height="26" rx="3"/>
+    <rect x="486" y="208" width="6" height="14" rx="3"/>
+    <rect x="498" y="200" width="6" height="22" rx="3"/>
+    <rect x="510" y="192" width="6" height="30" rx="3"/>
+    <rect x="522" y="204" width="6" height="18" rx="3"/>
+  </g>
+  <rect x="392" y="256" width="296" height="6" rx="3" fill="#27272a"/>
+  <rect x="392" y="256" width="196" height="6" rx="3" fill="url(#goldSilver)"/>
+  <circle cx="588" cy="259" r="7" fill="#FFED9C"/>
+  <circle cx="540" cy="316" r="26" fill="url(#goldSilver)"/>
+  <polygon points="534,306 534,326 551,316" fill="#0a0a0a"/>
+  <circle cx="478" cy="316" r="18" fill="#18181b" stroke="#FFD700" stroke-opacity="0.4"/>
+  <circle cx="602" cy="316" r="18" fill="#18181b" stroke="#C0C0C0" stroke-opacity="0.4"/>
+  <rect x="392" y="364" width="140" height="34" rx="10" fill="#18181b" stroke="#FFD700" stroke-opacity="0.3"/>
+  <rect x="548" y="364" width="140" height="34" rx="10" fill="#18181b" stroke="#C0C0C0" stroke-opacity="0.3"/>
+  <text x="462" y="385" fill="#FFED9C" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">React.js + Vite</text>
+  <text x="618" y="385" fill="#D4D4D8" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">Queue &amp; Discover</text>
+</svg>
