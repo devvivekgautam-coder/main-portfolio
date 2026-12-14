@@ -19,7 +19,7 @@ export const PROJECTS = [
     liveUrl: import.meta.env.VITE_PROJECT_MUSIC_GALAXY_DEMO || '',
     repoUrl:
       import.meta.env.VITE_PROJECT_MUSIC_GALAXY_REPO ||
-      'https://github.com/devvivekgautam-coder',
+      'https://devvivekgautam-coder.github.io/Music-Galaxy/',
     highlights: [
       'Dynamic playlist browsing and responsive audio player controls',
       'Fast client-side routing and instant track filtering powered by Vite',
@@ -40,7 +40,7 @@ export const PROJECTS = [
     liveUrl: import.meta.env.VITE_PROJECT_SOCIALSPHERE_DEMO || '',
     repoUrl:
       import.meta.env.VITE_PROJECT_SOCIALSPHERE_REPO ||
-      'https://github.com/devvivekgautam-coder',
+      'https://devvivekgautam-coder.github.io/clinic-project/',
     highlights: [
       'Structured social feed architecture with clean state management',
       'Server-backed post interactions, user profiles, and responsive media cards',
@@ -61,7 +61,7 @@ export const PROJECTS = [
     liveUrl: import.meta.env.VITE_PROJECT_FRUITSELL_DEMO || '',
     repoUrl:
       import.meta.env.VITE_PROJECT_FRUITSELL_REPO ||
-      'https://github.com/devvivekgautam-coder',
+      'https://fruity-ecommerce.vercel.app/',
     highlights: [
       'Clean product showcase cards with category filtering and quick cart actions',
       'Utility-first Tailwind CSS layout optimized for mobile and desktop shoppers',
