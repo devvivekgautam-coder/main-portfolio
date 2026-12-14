@@ -4,8 +4,8 @@ import { ContactShadows, Float } from '@react-three/drei';
 import * as THREE from 'three';
 
 /**
- * Loads /assets/images/icon.png, auto-crops outer white padding around the
- * circular VG emblem, and returns a transparent circular CanvasTexture.
+ * Loads assets/images/icon.png via Vite BASE_URL, auto-crops outer white padding
+ * around the circular VG emblem, and returns a transparent circular CanvasTexture.
  */
 function useCroppedVGTexture() {
   const [texture, setTexture] = useState(null);
@@ -15,7 +15,7 @@ function useCroppedVGTexture() {
     let createdTexture = null;
     const img = new Image();
     img.crossOrigin = 'anonymous';
-    img.src = '/assets/images/icon.png';
+    img.src = `${import.meta.env.BASE_URL}assets/images/icon.png`;
 
     img.onload = () => {
       if (cancelled) return;

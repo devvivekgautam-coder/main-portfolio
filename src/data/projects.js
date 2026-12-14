@@ -3,6 +3,8 @@
  * Live Demo and GitHub Repository URLs can be configured via Vite environment
  * variables (.env) or updated directly below.
  */
+const BASE = import.meta.env.BASE_URL;
+
 export const PROJECTS = [
   {
     id: 'music-galaxy',
@@ -10,7 +12,7 @@ export const PROJECTS = [
     category: 'Streaming Web App',
     shortDescription:
       'A sleek music streaming web application built with React.js, Vite, and modern web technologies for seamless audio discovery and playback.',
-    thumbnail: '/assets/projects/music-galaxy.svg',
+    thumbnail: `${BASE}assets/projects/music-galaxy.svg`,
     technologies: ['React.js', 'Vite', 'JavaScript ES6+', 'Modern CSS', 'Web Audio UI'],
     accentColor: '#38bdf8',
     secondaryColor: '#8b5cf6',
@@ -31,7 +33,7 @@ export const PROJECTS = [
     category: 'Full Stack Social Platform',
     shortDescription:
       'An interactive social media application built with Next.js and backend technologies enabling rich user feeds, engagement, and modern community workflows.',
-    thumbnail: '/assets/projects/socialsphere.svg',
+    thumbnail: `${BASE}assets/projects/socialsphere.svg`,
     technologies: ['Next.js', 'React', 'Node.js', 'Backend APIs', 'Database Integration'],
     accentColor: '#8b5cf6',
     secondaryColor: '#22d3ee',
@@ -52,7 +54,7 @@ export const PROJECTS = [
     category: 'E-Commerce Interface',
     shortDescription:
       'A modern fruit-selling e-commerce interface combining crisp product presentation, intuitive cart interactions, and responsive styling with React.js and Tailwind CSS.',
-    thumbnail: '/assets/projects/fruitsell.svg',
+    thumbnail: `${BASE}assets/projects/fruitsell.svg`,
     technologies: ['React.js', 'Tailwind CSS', 'JavaScript', 'Responsive UI'],
     accentColor: '#22d3ee',
     secondaryColor: '#3b82f6',

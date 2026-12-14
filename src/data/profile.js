@@ -1,3 +1,5 @@
+const BASE = import.meta.env.BASE_URL;
+
 export const PROFILE = {
   brand: 'Portfolium',
   name: 'Vivek Gautam',
@@ -11,10 +13,10 @@ export const PROFILE = {
   email: 'dev.vivekgautam@gmail.com',
   githubUrl: 'https://github.com/devvivekgautam-coder',
   linkedinUrl: 'https://www.linkedin.com/in/vivek-gautam-2737a7367/',
-  resumeUrl: '/assets/pdf/Vivek_Gautam_Resume.pdf',
-  heroImage: '/assets/images/vivek-hero.png',
-  aboutImage: '/assets/images/vivek-about.png',
-  favicon: '/assets/images/icon.png',
+  resumeUrl: `${BASE}assets/pdf/Vivek_Gautam_Resume.pdf`,
+  heroImage: `${BASE}assets/images/vivek-hero.png`,
+  aboutImage: `${BASE}assets/images/vivek-about.png`,
+  favicon: `${BASE}assets/images/icon.png`,
   pillars: [
     {
       id: 'journey',
